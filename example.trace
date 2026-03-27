@@ -1,0 +1,28 @@
+// basic pointer usage
+int x = 10
+int* p
+p = &x
+deref p
+*p = 42
+deref p
+
+// null dereference
+int* q
+deref q
+
+// malloc and free
+int* buf
+buf = malloc(16)
+deref buf
+free(buf)
+
+// double free
+free(buf)
+
+// dangling pointer
+int* a
+int* b
+a = malloc(8)
+b = &x
+free(a)
+deref a
